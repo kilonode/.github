@@ -46,6 +46,6 @@ A continuously updated, probability-calibrated model of when any AI campus on Ea
 
 ## Contact
 
-**hello@kilonode.net** · [kilonode.net](https://kilonode.net) · [LinkedIn](https://www.linkedin.com/company/kilonode) · [X](https://x.com/kilonode) · [YouTube](https://www.youtube.com/@kilonode) · [Crunchbase](https://www.crunchbase.com/organization/kilonode) · [Wellfound](https://wellfound.com/company/kilonode)
+**hello@kilonode.net** · [kilonode.net](https://kilonode.net) · [LinkedIn](https://www.linkedin.com/company/kilonode) · [X](https://x.com/kilonode) · [YouTube](https://www.youtube.com/@kilonode) · [Crunchbase](https://www.crunchbase.com/organization/kilonode) · [Wellfound](https://wellfound.com/company/kilonode) · [Medium](https://medium.com/@kilonode)
 
 Developers, investors and partners welcome.
